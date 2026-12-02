@@ -82,7 +82,7 @@ The form posts to Formspree in the background and shows a success / error messag
 
 Setup (one-time, ~5 minutes):
 
-1. Sign up at https://formspree.io (use info@genesishub.online so notifications land in the shared inbox) and confirm the email.
+1. Sign up at https://formspree.io (use admin@genesishub.online so notifications land in the shared inbox) and confirm the email.
 2. **+ New form** → name it e.g. "GenesisHub Contact" → copy the endpoint, which looks like `https://formspree.io/f/abcdwxyz`.
 3. In `index.html`, the endpoint is the `action` URL on the `<form>` tag (currently `https://formspree.io/f/xjykywbr`). To switch forms, replace it there. If it is ever set back to `REPLACE_ME`, the button falls back to opening the visitor's mail app.
 4. In the Formspree form settings, add `https://www.genesishub.online` under **Restrict to Domain** (blocks other sites from posting to your endpoint).

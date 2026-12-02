@@ -32,7 +32,7 @@
       e.preventDefault();
       var subject = encodeURIComponent('[Web] ' + v('subject'));
       var body = encodeURIComponent('Name: ' + v('first-name') + ' ' + v('last-name') + '\nCompany: ' + v('company') + '\nEmail: ' + v('email') + '\n\n' + v('message'));
-      window.location.href = 'mailto:info@genesishub.online?subject=' + subject + '&body=' + body;
+      window.location.href = 'mailto:admin@genesishub.online?subject=' + subject + '&body=' + body;
     });
     return;
   }
